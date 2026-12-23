@@ -115,6 +115,7 @@ import { readLocalApi } from "../localApi";
 import { configuredHostedAppUrl } from "../hostedPairing";
 import { useSidebarPendingFileDropStore } from "../sidebarPendingFileDropStore";
 import { SidebarFolderDrop } from "./sidebar/SidebarFolderDrop";
+import { SidebarTabs } from "../custom/SidebarTabs";
 import {
   isSubfolderOfRepositoryGroup,
   pickableProjectGroups,
@@ -3793,6 +3794,11 @@ export default function Sidebar({ routeReveal }: { routeReveal: SidebarRouteReve
               searchResultCount={searchResultKeys.length}
               activeSearchResultIndex={activeSearchResultIndex}
               onClearSearch={clearThreadSearch}
+            />
+            <SidebarTabs
+              groups={scopeGroups}
+              selectedKeys={projectScopeKeys}
+              onSelectKeys={setProjectScopeKeys}
             />
           </SidebarGroup>
         }
