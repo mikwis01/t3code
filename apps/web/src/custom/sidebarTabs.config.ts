@@ -1,5 +1,6 @@
 import {
   BriefcaseIcon,
+  CodeXmlIcon,
   GraduationCapIcon,
   LayersIcon,
   MessageCircleIcon,
@@ -41,8 +42,17 @@ export const SIDEBAR_TABS: readonly SidebarTab[] = [
     icon: BriefcaseIcon,
     color: "#f59e0b",
     kind: "projects",
-    names: ["praca", "work"],
-    paths: ["/rbrain/projects/praca", "/rbrain/projects/work", "/rbrain/projects/coding/t3code"],
+    names: ["praca", "work", "pay"],
+    paths: ["/rbrain/projects/praca", "/rbrain/projects/work", "/Users/raev/pay"],
+  },
+  {
+    id: "code",
+    label: msg("Kod"),
+    icon: CodeXmlIcon,
+    color: "#10b981",
+    kind: "projects",
+    names: ["coding", "t3code"],
+    paths: ["/rbrain/projects/coding"],
   },
   {
     id: "scratch",
